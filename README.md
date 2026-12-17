@@ -1,4 +1,4 @@
-# # Solent University - Computer Science (Year 1)
+# Solent University - Computer Science (Year 1)
 
 This repository contains my weekly seminar tasks, lecture notes, and lab exercises for the BSc (Hons) Computer Science program at Solent University (Manchester Campus). 
 
